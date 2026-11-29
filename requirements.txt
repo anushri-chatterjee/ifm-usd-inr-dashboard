@@ -1,0 +1,5 @@
+streamlit>=1.45
+pandas
+numpy
+openpyxl
+plotly
